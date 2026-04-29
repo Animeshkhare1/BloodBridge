@@ -1,0 +1,16 @@
+com\bloodbridge\model\User$Role.class
+com\bloodbridge\controller\BloodBridgeController.class
+com\bloodbridge\repository\BloodRequestRepository.class
+com\bloodbridge\model\BloodRequest.class
+com\bloodbridge\model\Donor.class
+com\bloodbridge\model\Trackable.class
+com\bloodbridge\repository\DonorRepository.class
+com\bloodbridge\model\BloodRequest$Status.class
+com\bloodbridge\BloodBridgeApplication.class
+com\bloodbridge\service\MatchingService.class
+com\bloodbridge\model\BloodCompatibility.class
+com\bloodbridge\model\User.class
+com\bloodbridge\model\BloodRequest$Urgency.class
+com\bloodbridge\model\Matchable.class
+com\bloodbridge\repository\UserRepository.class
+com\bloodbridge\model\Requester.class
